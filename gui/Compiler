@@ -1,0 +1,2 @@
+#bin/bash
+x86_64-w64-mingw32-g++ testing.cpp -o pixels.exe -static -static-libgcc -static-libstdc++ -lgdi32 -luser32 -lcomdlg32
